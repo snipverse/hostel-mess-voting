@@ -1,0 +1,22 @@
+# Node dependencies
+node_modules/
+
+# Environment variables
+.env
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# OS / Editor specific junk
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Optional: coverage and build output if you ever add tests or build steps
+coverage/
+dist/
+build/
